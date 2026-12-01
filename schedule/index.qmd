@@ -76,7 +76,7 @@ The schedule is provisional --- topics, readings, and the exact placement of qui
 |:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 25 | Tue 11/24 | The life of a drug | [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-1.html) | [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-01.html) | | |
 |  | Wed–Fri 11/25–27 | *Thanksgiving --- no class* | | | | |
-| 26 | Tue 12/1 | Why new drugs cost so much | | | [{{< fa gamepad title="Simulation" >}}](../assignments/index.qmd#simulations) | |
+| 26 | Tue 12/1 | Why new drugs cost so much | [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-2.html) | [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-02.html) | [{{< fa gamepad title="Simulation" >}}](../assignments/index.qmd#simulations) | |
 | 27 | Thu 12/3 | Generics and the patent cliff | [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-3.html) | [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-03.html) | [{{< fa comments title="Panel" >}}](../assignments/panel8.qmd) [{{< fa clipboard-question title="Quiz" >}}](../assignments/index.qmd#quizzes) | |
 : {tbl-colwidths="[7,11,36,8,8,10,10]"}
 
@@ -95,5 +95,4 @@ Material we won't cover in class, here if you want to go further:
 
 - **Physician learning** --- how doctors update from experience (Bayesian learning): [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/02-physicians/physicians-04.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part2/physicians-3-1.html)
 - **Physician training & location** --- where physicians train and practice: [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/02-physicians/physicians-05.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part2/physicians-3-2.html)
-- **Brand-name drug pricing** --- monopoly and differentiated pricing:[{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-02.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-2.html)
-- **Regulation & innovation** --- R&D incentives and drug-pricing policy:[{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-04.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-4.html)
+- **Regulation & innovation** --- R&D incentives and drug-pricing policy: [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-04.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-4.html)
