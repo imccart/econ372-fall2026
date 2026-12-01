@@ -62,7 +62,6 @@ sometimes reworded.
 - **Panel 4 — Overtreated?** · Thu 10/8 · [guide](panel4.qmd)
 - **Panel 5 — The end of fee-for-service?** · Tue 10/20 · [guide](panel5.qmd)
 - **Panel 6 — Does profit status matter?** · Tue 10/27 · [guide](panel6.qmd)
-- **Panel 8 — Generics and the patent cliff** · Thu 12/3 · [guide](panel8.qmd)
 
 On Tue 11/17 the panel works through the [practice exam](../resources/practice-exam.qmd)
 instead of a reading: each panelist takes one problem at the board and the rest
