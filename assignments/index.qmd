@@ -67,8 +67,9 @@ On Tue 11/17 the panel works through the [practice exam](../resources/practice-e
 instead of a reading: each panelist takes one problem at the board and the rest
 of the class works it alongside them in Commons.
 
-The last class is a reverse panel, in which invited guests put the questions to
-the class.
+The last class is a reverse panel. The panelists ask the questions and the rest
+of the class answers them. Everyone comes with three questions, since the panel
+is drawn in class. See the [guide](reverse-panel.qmd).
 
 ## Simulations
 

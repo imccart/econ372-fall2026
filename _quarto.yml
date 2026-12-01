@@ -102,6 +102,8 @@ website:
               file: assignments/panel5.qmd
             - text: "Panel 6"
               file: assignments/panel6.qmd
+            - text: "Reverse panel"
+              file: assignments/reverse-panel.qmd
         - text: "Simulations"
           href: assignments/index.qmd#simulations
         - text: "Quizzes"

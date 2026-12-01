@@ -84,10 +84,10 @@ The schedule is provisional --- topics, readings, and the exact placement of qui
 
 | Class | Date | Topic | Reading | Slides | Activity | Recap |
 |:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 28 | Tue 12/8 | The future of U.S. health care policy | | | [{{< fa comments title="Reverse panel" >}}](../assignments/index.qmd#sec-panels) | |
+| 28 | Tue 12/8 | The future of U.S. health care policy | | | [{{< fa comments title="Reverse panel" >}}](../assignments/reverse-panel.qmd) | |
 : {tbl-colwidths="[7,11,36,8,8,10,10]"}
 
-The finale is a **reverse panel** covering the whole semester --- invited guests put the questions to the class, now that you're the experts.
+The finale is a **reverse panel** covering the whole semester. The panelists ask the questions and the rest of the class answers them. Everyone comes with three questions, since the panel is drawn in class. See the [guide](../assignments/reverse-panel.qmd).
 
 ## Bonus / Optional
 
