@@ -95,4 +95,3 @@ Material we won't cover in class, here if you want to go further:
 
 - **Physician learning** --- how doctors update from experience (Bayesian learning): [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/02-physicians/physicians-04.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part2/physicians-3-1.html)
 - **Physician training & location** --- where physicians train and practice: [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/02-physicians/physicians-05.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part2/physicians-3-2.html)
-- **Regulation & innovation** --- R&D incentives and drug-pricing policy: [{{< fa person-chalkboard >}}](https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-04.html) [{{< fa book >}}](https://healthcare-markets.books.ianmccarthyecon.com/part4/pharma-1-4.html)
